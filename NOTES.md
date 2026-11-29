@@ -1,5 +1,11 @@
 # Notes
 
+## Eval log
+
+| date | commit | change | overall | new checks | cost |
+|------|--------|--------|---------|------------|------|
+| 2026-11-29 | 4014067 | required_skills include/exclude grader | 135/144 (93.8%) | required_skills 0/6 | $0.17 |
+
 ## Eval fields left out for now
 
 ## Eval targets (cases to add next)
