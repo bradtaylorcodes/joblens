@@ -53,6 +53,18 @@ def matches(expected, got) -> bool:
     return expected == got
 
 
+def grade_skills(spec: dict, skills: list[str]) -> tuple[list[str], list[str]]:
+    """Return (missing include terms, matched exclude terms); empty both = pass."""
+    folded = [s.casefold() for s in skills]
+
+    def found(term: str) -> bool:
+        return any(term.casefold() in s for s in folded)
+
+    missing = [t for t in spec.get("include", []) if not found(t)]
+    excluded = [t for t in spec.get("exclude", []) if found(t)]
+    return missing, excluded
+
+
 def actual(run: Run, name: str):
     if run.posting is None:
         return run.error
@@ -66,7 +78,14 @@ def score(runs: list[Run]) -> dict[str, FieldScore]:
             s = scores.setdefault(name, FieldScore())
             s.total += 1
             got = actual(run, name)
-            if run.posting is not None and matches(expected, got):
+            if run.posting is not None and name == "required_skills":
+                missing, excluded = grade_skills(expected, got)
+                if missing or excluded:
+                    detail = {"missing": missing, "excluded": excluded}
+                    s.failures.append((run.fixture, detail))
+                else:
+                    s.passes += 1
+            elif run.posting is not None and matches(expected, got):
                 s.passes += 1
             else:
                 s.failures.append((run.fixture, expected, got))

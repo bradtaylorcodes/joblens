@@ -18,18 +18,20 @@
       "salary_min": 160000,
       "salary_max": 180000,
       "salary_currency": "USD",
-      "discipline": "fullstack"
-    },
-    "include": [
-      "TypeScript",
-      "React"
-    ],
-    "exclude": [
-      "AI tools",
-      "product managers",
-      "ambiguity",
-      "years"
-    ]
+      "discipline": "fullstack",
+      "required_skills": {
+        "include": [
+          "TypeScript",
+          "React"
+        ],
+        "exclude": [
+          "AI tools",
+          "product managers",
+          "ambiguity",
+          "years"
+        ]
+      }
+    }
   },
   {
     "fixture": "posting_2_competitive.txt",
@@ -39,18 +41,20 @@
       "salary_min": null,
       "salary_max": null,
       "salary_currency": "USD",
-      "discipline": "fullstack"
-    },
-    "include": [
-      "TypeScript",
-      "React"
-    ],
-    "exclude": [
-      "AI tools",
-      "product managers",
-      "ambiguity",
-      "years"
-    ]
+      "discipline": "fullstack",
+      "required_skills": {
+        "include": [
+          "TypeScript",
+          "React"
+        ],
+        "exclude": [
+          "AI tools",
+          "product managers",
+          "ambiguity",
+          "years"
+        ]
+      }
+    }
   },
   {
     "fixture": "posting_3.txt",
