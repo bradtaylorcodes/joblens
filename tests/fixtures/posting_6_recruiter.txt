@@ -1,0 +1,16 @@
+Hi, 
+
+Hope you don't mind the quick message, but I wanted to reach out.
+
+I'm working with a fast growing AI networking software company and I have three engineering roles open that I thought could be relevant depending on where your interests sit.
+
+    Software Architect: owning the backend architecture of the core orchestration controller, making the decisions that are expensive to reverse across service boundaries, API contracts, and the abstraction layer between operators and underlying hardware. 
+
+
+    Lead Software Engineer - Infrastructure Agents: leading design and development of distributed agents running across servers, switches, and SmartNIC/DPU environments, managing VXLAN/EVPN overlays, routing, and policy enforcement in Go with deep Linux networking internals. 
+
+
+    Senior/Staff Backend Engineer: building and owning distributed control plane services in Go and Node.js, with strong database depth and a track record of turning ambiguous infrastructure requirements into production ready systems. 
+
+
+Appreciate it's a lot of info, but would you be interested in a quick call to discuss any of the above roles in more detail?

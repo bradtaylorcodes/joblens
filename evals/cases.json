@@ -19,7 +19,38 @@
       "salary_max": 180000,
       "salary_currency": "USD",
       "discipline": "fullstack"
-    }
+    },
+    "include": [
+      "TypeScript",
+      "React"
+    ],
+    "exclude": [
+      "AI tools",
+      "product managers",
+      "ambiguity",
+      "years"
+    ]
+  },
+  {
+    "fixture": "posting_2_competitive.txt",
+    "expected": {
+      "company": "Honeycomb",
+      "work_mode": "remote",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "discipline": "fullstack"
+    },
+    "include": [
+      "TypeScript",
+      "React"
+    ],
+    "exclude": [
+      "AI tools",
+      "product managers",
+      "ambiguity",
+      "years"
+    ]
   },
   {
     "fixture": "posting_3.txt",
@@ -43,6 +74,17 @@
     }
   },
   {
+    "fixture": "posting_4_onsite.txt",
+    "expected": {
+      "company": "DoorDash",
+      "work_mode": "onsite",
+      "salary_min": 130600,
+      "salary_max": 192000,
+      "salary_currency": "USD",
+      "discipline": "backend"
+    }
+  },
+  {
     "fixture": "posting_5.txt",
     "expected": {
       "company": "Stripe",
@@ -50,6 +92,17 @@
       "salary_min": 172000,
       "salary_max": 258000,
       "discipline": "frontend"
+    }
+  },
+  {
+    "fixture": "posting_6_recruiter.txt",
+    "expected": {
+      "company": null,
+      "work_mode": "unspecified",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "discipline": "backend"
     }
   }
 ]

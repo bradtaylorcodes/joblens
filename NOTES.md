@@ -5,7 +5,8 @@
 ## Eval targets (cases to add next)
 
 - **"Competitive salary" only**: no numbers stated. Expect `salary_min`/`salary_max` = null. Tests the "return null" prompt line, which the current eval can't measure (only 3 null labels).
-- **Recruiter posting, no company name**: spec gap. `company` is `str`, so null isn't allowed. Decide: agency name, null (schema change), or reject?
+- **Recruiter posting, no company name**: `company` will be `str` or null in the case that no company name is posted. This is common for recruiter messages.
+- **Multi-role message: which role does JobLens extract**: should we pick one or just go ahead and reject the posting?
 - **Onsite role**: no current case is labelled `onsite`, so that enum value is untested.
 
 ### Per-posting omissions
