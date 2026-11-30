@@ -4,7 +4,11 @@
 
 | date | commit | change | overall | new checks | cost |
 |------|--------|--------|---------|------------|------|
-| 2026-11-29 | 4014067 | required_skills include/exclude grader | 135/144 (93.8%) | required_skills 0/6 | $0.17 |
+| 2026-11-29 | 4014067 | baseline (targeted cases) | 135/144 (93.8%) | 51/60 (85.0%) | $0.17 |
+
+Baseline failures (all 9 in new cases; original 84 checks at 84/84):
+- company 21/24: posting_6_recruiter returned `''` ×3. Spec gap: `company: str` can't express "not stated". Fix 1.
+- required_skills 0/6: include always met (`missing: []`), and every failure was an exclude match. Model error: the prompt doesn't define a skill. Fix 2. Exclude hits over 6 runs: AI tools 6, product managers 4, years 4, ambiguity 0.
 
 ## Eval fields left out for now
 

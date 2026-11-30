@@ -1,0 +1,21 @@
+company: 21/24
+  ('posting_6_recruiter.txt', None, '')
+  ('posting_6_recruiter.txt', None, '')
+  ('posting_6_recruiter.txt', None, '')
+work_mode: 21/21
+salary_min: 24/24
+salary_max: 24/24
+salary_currency: 21/21
+discipline: 21/21
+required_skills: 0/6
+  ('posting_2.txt', {'missing': [], 'excluded': ['AI tools', 'product managers', 'years']})
+  ('posting_2.txt', {'missing': [], 'excluded': ['AI tools', 'product managers']})
+  ('posting_2.txt', {'missing': [], 'excluded': ['AI tools', 'product managers']})
+  ('posting_2_competitive.txt', {'missing': [], 'excluded': ['AI tools', 'years']})
+  ('posting_2_competitive.txt', {'missing': [], 'excluded': ['AI tools', 'product managers', 'years']})
+  ('posting_2_competitive.txt', {'missing': [], 'excluded': ['AI tools', 'years']})
+location: 3/3
+
+Overall: 135/144 (93.8%)
+Cost: $0.1734
+Latency: mean 1.91s, max 3.88s
