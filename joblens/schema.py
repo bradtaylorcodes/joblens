@@ -5,7 +5,7 @@ from pydantic import BaseModel
 
 class JobPosting(BaseModel):
     work_mode: Literal["remote", "hybrid", "onsite", "unspecified"]
-    company: str
+    company: str | None
     location: str | None
     salary_min: int | None
     salary_max: int | None
