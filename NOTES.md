@@ -34,6 +34,10 @@ Median client total: 1.83 s · median server latency: 1.73 s · server range: 1.
 Client − server (network + proxy) median: 0.13 s
 Cost per request: $0.006576 on all 5 (2838 in / 90 out) · $5 cap ≈ 760 calls
 
+README example output: one POST /extract of posting_2 to the deployed service, 2026-12-01T21:30:43Z (Fly v7, 60b9274). Server log: status=200 latency=2.137s input_tokens=2838 output_tokens=90 cost_usd=0.006576. Not part of the n=5 above.
+
+Spend cap: Anthropic workspace spend limit of $5/month, set in Lesson 5; confirmed still set 2026-12-01.
+
 ## Eval fields left out for now
 
 ## Eval targets (cases to add next)
