@@ -10,7 +10,8 @@ from joblens.schema import JobPosting
 SYSTEM_PROMPT = (
     "Extract structured data from the job posting. "
     "Use only information stated in the posting. "
-    "If a field is not stated, return null; do not infer or guess."
+    "If a field is not stated, return null; do not infer or guess. "
+    "Required skills are named languages, frameworks, tools, and engineering practices; soft skills, collaboration, experience requirements, and generic categories that don't name a specific technology don't count."
 )
 
 
