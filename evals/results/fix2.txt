@@ -1,0 +1,12 @@
+company: 24/24
+work_mode: 21/21
+salary_min: 24/24
+salary_max: 24/24
+salary_currency: 21/21
+discipline: 21/21
+required_skills: 6/6
+location: 3/3
+
+Overall: 144/144 (100.0%)
+Cost: $0.1618
+Latency: mean 1.63s, max 2.65s
