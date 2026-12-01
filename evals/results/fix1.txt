@@ -1,0 +1,16 @@
+company: 24/24
+work_mode: 21/21
+salary_min: 24/24
+salary_max: 24/24
+salary_currency: 21/21
+discipline: 21/21
+required_skills: 2/6
+  ('posting_2.txt', {'missing': [], 'excluded': ['AI tools', 'product managers', 'years']})
+  ('posting_2.txt', {'missing': [], 'excluded': ['AI tools', 'product managers', 'years']})
+  ('posting_2.txt', {'missing': [], 'excluded': ['AI tools', 'product managers']})
+  ('posting_2_competitive.txt', {'missing': [], 'excluded': ['AI tools']})
+location: 3/3
+
+Overall: 140/144 (97.2%)
+Cost: $0.1686
+Latency: mean 2.01s, max 5.34s
