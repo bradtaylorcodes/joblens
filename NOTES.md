@@ -16,6 +16,24 @@ Fix 1 result: company 21/24 → 24/24 (posting_6 now null). Credit Fix 1 with +3
 
 Fix 2 result: required_skills 2/6 → 6/6 (0/6 at baseline), no exclude hits, includes always met. Original 84 checks still 84/84, so no regressions. Overall 144/144: the eval is saturated again, so it needs new cases (Atos DM, posting_6 skills labels, multi-role) before it can measure the next change.
 
+## Measurements (deployed 60b9274 as Fly v7, 2026-12-01, client: Fedora)
+Cold start (cold /docs − warm /docs), n=3: 5.08, 4.05, 4.00 s (median 4.05)
+  (one extra round discarded: machine was still "stopping", not "stopped")
+
+Warm /extract, posting_2, n=5:
+
+| # | client total | server latency | input | output | cost_usd |
+|---|--------------|----------------|-------|--------|----------|
+| 1 | 3.249 | 3.078 | 2838 | 90 | 0.006576 |
+| 2 | 1.785 | 1.621 | 2838 | 90 | 0.006576 |
+| 3 | 1.717 | 1.627 | 2838 | 90 | 0.006576 |
+| 4 | 1.826 | 1.734 | 2838 | 90 | 0.006576 |
+| 5 | 1.960 | 1.832 | 2838 | 90 | 0.006576 |
+
+Median client total: 1.83 s · median server latency: 1.73 s · server range: 1.62–3.08 s
+Client − server (network + proxy) median: 0.13 s
+Cost per request: $0.006576 on all 5 (2838 in / 90 out) · $5 cap ≈ 760 calls
+
 ## Eval fields left out for now
 
 ## Eval targets (cases to add next)
